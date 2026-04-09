@@ -72,7 +72,7 @@ Este projeto mantém a licença estabelecida originalmente por **Heruzinyo**:
 | **Tradução Base & Edição Gráfica** | **Heruzinyo** | [🐙 GitHub](https://github.com/Heruzinyo) |
 
 <p align="left">
-  <a href="https://www.tiktok.com/@hekisai8777">
+  <a href="https://www.tiktok.com/@deividlubu">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white">
   </a>
 </p>
