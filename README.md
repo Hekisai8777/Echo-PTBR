@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://static.wikia.nocookie.net/echoproject/images/a/a4/Echo_Cover_Art.png" width="750" alt="Echo Cover Art">
+  <img src="https://github.com/Heruzinyo/EchoPTBR/blob/main/Promotional/GitHub/Social%20Preview.jpg" width="750" alt="Echo Cover Art">
 </p>
 
 # 🎮 Echo PT-BR (Localização & Continuação)
