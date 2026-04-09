@@ -77,5 +77,39 @@ Este projeto mantém a licença estabelecida originalmente por **Heruzinyo**:
   </a>
 </p>
 
+📊 Progresso Detalhado
+
+Abaixo você confere o status técnico de cada pasta e rota do jogo, incluindo o que já foi feito na base e o que está sendo continuado.
+
+### 📁 Geral e Gráficos
+| Pasta | Tradução | Status | Revisão | Status |
+| :--- | :---: | :---: | :---: | :---: |
+| **Gráficos** | 109/113 (96%) | ![96%](https://progress-bar.xyz/96/?&width=150) | 80/113 (70%) | ![70%](https://progress-bar.xyz/70/?&width=150) |
+| **Imagens** | 64/64 (100%) | ![100%](https://progress-bar.xyz/100/?&width=150) | 51/64 (79%) | ![79%](https://progress-bar.xyz/79/?&width=150) |
+| **Interface (UI)** | 45/49 (91%) | ![91%](https://progress-bar.xyz/91/?&width=150) | 29/49 (59%) | ![59%](https://progress-bar.xyz/59/?&width=150) |
+
+### 🎭 Status das Rotas
+| Rota | Tradução | Status | Revisão | Status |
+| :--- | :---: | :---: | :---: | :---: |
+| **Chase (Intro)** | 2137/2137 (100%) | ![100%](https://progress-bar.xyz/100/?&width=150) | 0/2137 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **TJ** | 6742/6742 (100%) | ![100%](https://progress-bar.xyz/100/?&width=150) | 0/6742 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **Flynn** | 775/15501 (5%) | ![5%](https://progress-bar.xyz/5/?&width=150) | 0/15501 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **Carl** | 322/8520 (3%) | ![3%](https://progress-bar.xyz/3/?&width=150) | 0/8520 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **SideStory** | 692/2502 (27%) | ![27%](https://progress-bar.xyz/27/?&width=150) | 0/2502 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **Leo** | 0/9549 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) | 0/9549 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+| **Jenna** | 0/11750 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) | 0/11750 (0%) | ![0%](https://progress-bar.xyz/0/?&width=150) |
+
+---
+
+### 🕒 Cronograma da Rota TJ (Concluída)
+| Dia | Tradução | Status |
+| :--- | :---: | :---: |
+| Monday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+| Tuesday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+| Wednesday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+| Thursday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+| Friday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+| Saturday-TJ | 100% | ![100%](https://progress-bar.xyz/100/?&width=150) |
+
 ---
 <p align="center">Feito com ❤️ por Hekisai</p>
